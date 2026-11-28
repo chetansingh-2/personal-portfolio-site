@@ -3,7 +3,7 @@
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: "Chetan",
+  name: "Chetan Singh",
   logo: "KCS", // shown top-left in the header
   role: "Data Engineer",
   location: "Gurugram, India",
