@@ -1,0 +1,5 @@
+node_modules
+dist
+.DS_Store
+# personal résumé (contains phone number) — add your own copy locally
+public/resume.pdf
