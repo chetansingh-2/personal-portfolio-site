@@ -3,7 +3,7 @@
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: "Kunwar Chetan Singh",
+  name: "Chetan Singh",
   role: "Data Engineer",
   location: "Gurugram, India",
   email: "kunwarchetansingh000@gmail.com",
