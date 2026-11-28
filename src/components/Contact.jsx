@@ -34,9 +34,11 @@ export default function Contact() {
             {copied ? "Copied ✓" : "Copy email"}
           </button>
           <span role="status" aria-live="polite" className="sr-only">{copied ? "Email copied" : ""}</span>
-          <a href={profile.resumeUrl} className="text-sm font-medium underline underline-offset-4 hover:text-accent">
-            Résumé (PDF)
-          </a>
+          {profile.resumeUrl && (
+            <a href={profile.resumeUrl} className="text-sm font-medium underline underline-offset-4 hover:text-accent">
+              Résumé (PDF)
+            </a>
+          )}
         </div>
         <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
           {Object.entries(profile.links).map(([name, href]) => (

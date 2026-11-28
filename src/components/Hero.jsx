@@ -28,12 +28,14 @@ export default function Hero() {
         >
           Get in touch
         </a>
-        <a
-          href={profile.resumeUrl}
-          className="rounded-full border border-ink px-6 py-3 text-sm font-medium transition-colors hover:bg-ink hover:text-paper"
-        >
-          Download résumé
-        </a>
+        {profile.resumeUrl && (
+          <a
+            href={profile.resumeUrl}
+            className="rounded-full border border-ink px-6 py-3 text-sm font-medium transition-colors hover:bg-ink hover:text-paper"
+          >
+            Download résumé
+          </a>
+        )}
       </Reveal>
 
       <dl className="mt-20 grid gap-10 border-t border-line pt-10 md:grid-cols-3">

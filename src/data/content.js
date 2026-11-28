@@ -7,7 +7,7 @@ export const profile = {
   role: "Data Engineer",
   location: "Gurugram, India",
   email: "kunwarchetansingh000@gmail.com",
-  resumeUrl: "/resume.pdf", // file lives in /public/resume.pdf
+  resumeUrl: "", // set to "/resume.pdf" once you host a phone-free copy in /public (buttons hide while empty)
   // TODO: replace each "#" with your real profile URL
   links: {
     LinkedIn: "#",
