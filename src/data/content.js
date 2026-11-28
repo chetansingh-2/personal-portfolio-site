@@ -3,7 +3,8 @@
 // ─────────────────────────────────────────────────────────────
 
 export const profile = {
-  name: "Chetan Singh",
+  name: "Chetan",
+  logo: "KCS", // shown top-left in the header
   role: "Data Engineer",
   location: "Gurugram, India",
   email: "kunwarchetansingh000@gmail.com",
@@ -43,7 +44,7 @@ export const experience = [
     ],
   },
   {
-    company: "Opinium.ai",
+    company: "T9L Qubes",
     role: "Associate Software Engineer",
     period: "Jul 2024 – Sep 2025",
     place: "New Delhi",

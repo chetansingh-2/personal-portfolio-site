@@ -12,7 +12,7 @@ export default function Header() {
     <header className="sticky top-0 z-20 border-b border-line bg-paper/90 backdrop-blur">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-5 py-4 md:px-8">
         <a href="#top" className="font-display text-lg font-semibold">
-          {profile.name.split(" ").map((w) => w[0]).join("")}
+          {profile.logo}
           <span className="text-accent">.</span>
         </a>
         <nav aria-label="Primary">
